@@ -25,12 +25,30 @@ Niagara Region, Ontario, Canada</p>
 - **Build** — API-backed product features with authentication, relational data, and real-time workflows.
 - **Ship** — Tested, containerized releases with CI/CD, performance checks, and practical documentation.
 
+## Published apps
+
+### [VM One](https://viacheslavmurakhin.com/vm-one) · iPhone and iPad
+
+Clients can find local studios, compare available times and book appointments. Studio teams manage their calendars, services and client follow-ups from a shared workspace.
+
+`React Native` · `Expo` · `Next.js` · `TypeScript` · `PostgreSQL`
+
+[App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Studio sign-in](https://booking.vmnorth.com/) · [Support](https://booking.vmnorth.com/support)
+
+### [FlipClock Display](https://vmnorth.com/flipclock) · macOS
+
+I built a fullscreen clock for Apple silicon Macs. It can open on a schedule, pause automatic launch during detected calls and show optional local weather on a second display.
+
+`React` · `TypeScript` · `Tauri` · `Rust` · `Swift` · `StoreKit` · `WeatherKit`
+
+[Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Project and screenshots](https://github.com/WenziLikes/FlipClock) · [Support](https://vmnorth.com/flipclock/support)
+
 ## Featured repository
 
 ### [VMNorth.com](https://github.com/WenziLikes/VMNorth.com) · [Live product ↗](https://vmnorth.com)
 
 <a href="https://vmnorth.com">
-  <img src="https://raw.githubusercontent.com/WenziLikes/VMNorth.com/main/screenshots/overview.png" alt="VMNorth.com multilingual product platform" width="100%">
+  <img src="https://raw.githubusercontent.com/WenziLikes/VMNorth.com/main/screenshots/homepage.png" alt="VMNorth.com multilingual product platform" width="100%">
 </a>
 
 A multilingual product platform that connects a public portfolio and sales experience with guided project intake, real-time visitor communication, and secure admin operations.
