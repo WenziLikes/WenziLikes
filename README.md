@@ -29,11 +29,11 @@ Niagara Region, Ontario, Canada</p>
 
 ### [VM One](https://viacheslavmurakhin.com/vm-one) · iPhone and iPad
 
-Clients can find local studios, compare available times and book appointments. Studio teams manage their calendars, services and client follow-ups from a shared workspace.
+I built a shared booking calendar for 12 service industries. A PostgreSQL transaction prevents two clients from taking the same slot. I added WebAuthn passkeys with an email fallback and push alerts that take specialists to the right day in their schedule.
 
 `React Native` · `Expo` · `Next.js` · `TypeScript` · `PostgreSQL`
 
-[App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Studio sign-in](https://booking.vmnorth.com/) · [Support](https://booking.vmnorth.com/support)
+[App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Studio sign-in](https://booking.vmnorth.com/login) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy)
 
 ### [FlipClock Display](https://vmnorth.com/flipclock) · macOS
 
