@@ -37,7 +37,7 @@ Clients can find local studios, compare available times and book appointments. S
 
 ### [FlipClock Display](https://vmnorth.com/flipclock) · macOS
 
-I built a fullscreen clock for Apple silicon Macs. It can open on a schedule, pause automatic launch during detected calls and show optional local weather on a second display.
+I shipped a fullscreen Mac clock with scheduled launch, OLED protection and optional WeatherKit forecasts. My [weather prototype](https://viacheslavmurakhin.com/flipclock#weather-preview) uses rainfall and wind data to animate a mountain lake.
 
 `React` · `TypeScript` · `Tauri` · `Rust` · `Swift` · `StoreKit` · `WeatherKit`
 
