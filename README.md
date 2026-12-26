@@ -29,15 +29,15 @@ Niagara Region, Ontario, Canada</p>
 
 ### [VM One](https://viacheslavmurakhin.com/vm-one) · iPhone and iPad
 
-I built a shared booking calendar for 12 service industries. A PostgreSQL transaction prevents two clients from taking the same slot. I added WebAuthn passkeys with an email fallback and push alerts that take specialists to the right day in their schedule.
+I built a shared booking calendar for 12 service industries. A PostgreSQL transaction prevents two clients from taking the same slot. For VM One 0.1.82 I added passkeys on iPhone and iPad with an email fallback and push alerts that take specialists to the right day in their schedule.
 
 `React Native` · `Expo` · `Next.js` · `TypeScript` · `PostgreSQL`
 
 [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Studio sign-in](https://booking.vmnorth.com/login) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy)
 
-### [FlipClock Display](https://vmnorth.com/flipclock) · macOS
+### [FlipClock Display](https://vmnorth.com/flipclock) · macOS · iPhone and iPad preview
 
-I shipped a fullscreen Mac clock with scheduled launch, OLED protection and optional WeatherKit forecasts. My [weather prototype](https://viacheslavmurakhin.com/flipclock#weather-preview) uses rainfall and wind data to animate a mountain lake.
+I shipped a fullscreen Mac clock with scheduled launch, OLED protection and optional WeatherKit forecasts. For the 1.4.0 preview I built free, optional iCloud Keychain sync for 11 preferences and a [movable Pro forecast](https://viacheslavmurakhin.com/flipclock#weather-preview) that animates a mountain lake using rain and wind data.
 
 `React` · `TypeScript` · `Tauri` · `Rust` · `Swift` · `StoreKit` · `WeatherKit`
 
