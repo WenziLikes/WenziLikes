@@ -35,13 +35,15 @@ I built a shared booking calendar for 12 service industries. A PostgreSQL transa
 
 [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Studio sign-in](https://booking.vmnorth.com/login) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy)
 
+[iPhone sign-in and assigned appointments](https://viacheslavmurakhin.com/vm-one#studio-alerts) · Simulator examples with sample data.
+
 ### [FlipClock Display](https://vmnorth.com/flipclock) · macOS · iPhone and iPad preview
 
 I shipped a fullscreen Mac clock with scheduled launch, OLED protection and optional WeatherKit forecasts. For the 1.4.0 preview I built free, optional iCloud Keychain sync for 11 preferences and a [movable Pro forecast](https://viacheslavmurakhin.com/flipclock#weather-preview) that animates a mountain lake using rain and wind data.
 
 `React` · `TypeScript` · `Tauri` · `Rust` · `Swift` · `StoreKit` · `WeatherKit`
 
-[Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Project and screenshots](https://github.com/WenziLikes/FlipClock) · [Support](https://vmnorth.com/flipclock/support)
+[Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Project and screenshots](https://github.com/WenziLikes/FlipClock) · [iPhone and iPad preview](https://viacheslavmurakhin.com/flipclock#mobile-preview) · [Support](https://vmnorth.com/flipclock/support)
 
 ## Featured repository
 
