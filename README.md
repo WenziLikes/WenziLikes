@@ -29,9 +29,11 @@ Niagara Region, Ontario, Canada</p>
 
 ### [VM One](https://viacheslavmurakhin.com/vm-one) · iPhone and iPad
 
-I built a shared booking calendar for 12 service industries. A PostgreSQL transaction prevents two clients from taking the same slot. For VM One 0.1.82 I added passkeys on iPhone and iPad with an email fallback and push alerts that take specialists to the right day in their schedule.
+I built a shared booking calendar for 12 service industries. A PostgreSQL transaction prevents two clients from taking the same slot. I added passkeys on iPhone and iPad with an email fallback and push alerts that take specialists to the right day in their schedule.
 
 `React Native` · `Expo` · `Next.js` · `TypeScript` · `PostgreSQL`
+
+In [VM One 0.1.83](https://vmnorth.com/vm-one), I fixed a navigation issue that could hide the appointment when a team member opened an older booking alert.
 
 [App Store](https://apps.apple.com/ca/app/vm-one/id6840408615) · [Studio sign-in](https://booking.vmnorth.com/login) · [Support](https://booking.vmnorth.com/support) · [Privacy](https://booking.vmnorth.com/privacy)
 
@@ -43,7 +45,7 @@ I shipped a fullscreen Mac clock with scheduled launch, OLED protection and opti
 
 `React` · `TypeScript` · `Tauri` · `Rust` · `Swift` · `StoreKit` · `WeatherKit`
 
-[Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Project and screenshots](https://github.com/WenziLikes/FlipClock) · [iPhone and iPad preview](https://viacheslavmurakhin.com/flipclock#mobile-preview) · [Support](https://vmnorth.com/flipclock/support)
+[How I built FlipClock](https://viacheslavmurakhin.com/flipclock#developer-notes) · [Mac App Store](https://apps.apple.com/ca/app/flipclock-display/id6759590290?mt=12) · [Project and screenshots](https://github.com/WenziLikes/FlipClock) · [iPhone and iPad preview](https://viacheslavmurakhin.com/flipclock#mobile-preview) · [Support](https://vmnorth.com/flipclock/support)
 
 ## Featured repository
 
